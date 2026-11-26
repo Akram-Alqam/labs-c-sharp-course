@@ -1,0 +1,15 @@
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\bin\Debug\net10.0\A1.exe
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\bin\Debug\net10.0\A1.deps.json
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\bin\Debug\net10.0\A1.runtimeconfig.json
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\bin\Debug\net10.0\A1.dll
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\bin\Debug\net10.0\A1.pdb
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\A1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\A1.AssemblyInfoInputs.cache
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\A1.AssemblyInfo.cs
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\A1.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\A1.sourcelink.json
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\A1.dll
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\refint\A1.dll
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\A1.pdb
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\A1.genruntimeconfig.cache
+C:\Users\Administrator\Pictures\study\Visual Programming\assignment_1\A1\obj\Debug\net10.0\ref\A1.dll
